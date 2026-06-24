@@ -1,0 +1,70 @@
+{
+  "pages": [
+    {
+      "path": "pages/overview/index",
+      "style": {
+        "navigationBarTitleText": "总览",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/alerts/index",
+      "style": {
+        "navigationBarTitleText": "告警",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/control/index",
+      "style": {
+        "navigationBarTitleText": "控制",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/diagnosis/index",
+      "style": {
+        "navigationBarTitleText": "诊断",
+        "enablePullDownRefresh": true
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "慧田智测",
+    "navigationBarBackgroundColor": "#12382a",
+    "backgroundColor": "#eef4ed"
+  },
+  "tabBar": {
+    "color": "#627167",
+    "selectedColor": "#2f6b4f",
+    "borderStyle": "white",
+    "backgroundColor": "#fffdf7",
+    "list": [
+      {
+        "pagePath": "pages/overview/index",
+        "text": "总览",
+        "iconPath": "static/tab/overview.png",
+        "selectedIconPath": "static/tab/overview-active.png"
+      },
+      {
+        "pagePath": "pages/alerts/index",
+        "text": "告警",
+        "iconPath": "static/tab/alerts.png",
+        "selectedIconPath": "static/tab/alerts-active.png"
+      },
+      {
+        "pagePath": "pages/control/index",
+        "text": "控制",
+        "iconPath": "static/tab/control.png",
+        "selectedIconPath": "static/tab/control-active.png"
+      },
+      {
+        "pagePath": "pages/diagnosis/index",
+        "text": "诊断",
+        "iconPath": "static/tab/diagnosis.png",
+        "selectedIconPath": "static/tab/diagnosis-active.png"
+      }
+    ]
+  }
+}
